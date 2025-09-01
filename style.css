@@ -1,0 +1,108 @@
+*{
+    padding: 0%;
+    margin: 0;
+    box-sizing: border-box;  
+}
+#bod{
+    height: 100vh;
+       background: linear-gradient(30deg,deeppink,rgb(151, 23, 91),purple);
+       display: flex;
+       justify-content: center;
+       align-items: center;
+       animation: moves 3s ease infinite;
+         background-size: 300% 300%;
+}
+#section{
+    position: relative;
+}
+#for{
+    position: absolute;
+    border: 2px solid,rgba(235, 217, 245,0.171);
+    padding: 6%;
+    font-size: 30px;
+      background-color: rgba(119, 113, 113, 0.171);
+    font-family: 'Poppins', sans-serif;
+   
+}
+.group{
+   padding: 2% 0;
+   display: flex;
+   flex-direction: column;
+   text-align: center;
+   color: rgb(235, 217, 245);
+ 
+}
+.button{
+    width: 100px;
+    height: 50px;
+     margin-top: 10%;
+   margin-left: 29%;
+    position: relative;
+    border: 2px solid rgb(235,217,245);
+   border-radius: 20px 15px 20px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.button:hover{
+     
+    z-index: 1;
+}
+.button::after{
+    position: absolute;
+     width: 100%;
+    height: 100%;
+    content: '';
+    background-color: brown;
+    background-image: linear-gradient(125deg,rgb(43, 7, 248),rgb(206, 34, 206));
+    border-radius: 1000px;
+    border-radius: 20px 15px 20px 15px;
+    z-index: -1;
+}
+.button input{
+background: transparent;
+   font-size: 18px;
+   border: none;
+   padding: 5px;
+     color: #ebd9f5;
+     z-index: 1;
+}
+.group input {
+    border: none;
+    outline: none;
+ border-radius: 20px 15px 20px 15px;
+ padding: 5px;
+ font-size: 15px;
+  background-color: #ebd9f5;
+  margin-bottom: 8px;
+ 
+}
+
+.errorMsg{
+    color: red;
+    font-size: 14px;
+    margin-top: 2px;
+    height: 16px;
+}
+input.error {
+    border: 2px solid red;
+}
+
+input.success {
+    border: 2px solid green;
+}
+
+@keyframes moves{
+    0%{
+        background-position: 0% 50%;
+    }
+ 
+    
+    50%{
+        background-position: 100% 50%;
+    }
+    100%{
+        background-position: 0% 50%;
+    }
+}
